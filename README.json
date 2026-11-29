@@ -300,7 +300,7 @@
                 "language": "PHP",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-27T01:30:51Z",
-                "open_issues": 3,
+                "open_issues": 4,
                 "owner": "silverstripe",
                 "repo": "silverstripe-populate",
                 "stars": 25,
@@ -592,7 +592,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:52:20.174Z",
+    "last_updated": "2026-11-29T13:12:58.272Z",
     "original_repository_info": {
       "archived": false,
       "description": "Useful resources for Silverstripe CMS and framework",
