@@ -144,7 +144,7 @@
                 "open_issues": 3,
                 "owner": "Dean-Forest-Tech",
                 "repo": "silverstripe-searchable",
-                "stars": 13,
+                "stars": 12,
                 "topics": [
                   "fulltext-search",
                   "fulltextsearch",
@@ -592,7 +592,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T15:12:40.684Z",
+    "last_updated": "2026-12-01T22:28:18.810Z",
     "original_repository_info": {
       "archived": false,
       "description": "Useful resources for Silverstripe CMS and framework",
