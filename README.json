@@ -45,7 +45,7 @@
                 "id": 10893201,
                 "language": "PHP",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-23T23:23:19Z",
+                "last_commit": "2026-12-02T23:56:33Z",
                 "open_issues": 145,
                 "owner": "tractorcow-farm",
                 "repo": "silverstripe-fluent",
@@ -217,7 +217,7 @@
                 "open_issues": 1,
                 "owner": "lekoala",
                 "repo": "silverstripe-debugbar",
-                "stars": 54,
+                "stars": 55,
                 "topics": [
                   "debugbar",
                   "module",
@@ -242,7 +242,7 @@
                 "language": "PHP",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-04-28T14:09:47Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "silverleague",
                 "repo": "silverstripe-ideannotator",
                 "stars": 47,
@@ -282,7 +282,7 @@
                 "open_issues": 2,
                 "owner": "axllent",
                 "repo": "silverstripe-version-truncator",
-                "stars": 35,
+                "stars": 36,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:32:30.147Z"
@@ -592,7 +592,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:28:18.810Z",
+    "last_updated": "2026-12-03T03:40:53.063Z",
     "original_repository_info": {
       "archived": false,
       "description": "Useful resources for Silverstripe CMS and framework",
